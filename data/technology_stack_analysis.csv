@@ -1,0 +1,11 @@
+tech_stack,job_count,average_salary,median_salary
+"Java, Spring Boot, Kafka, PostgreSQL",1555,121468.34,111163.0
+"Rust, WebAssembly, System Architecture",1548,120301.33,110731.75
+"Ruby on Rails, Redis, Heroku",1528,121686.15,110596.25
+"Python, Airflow, Snowflake, dbt",1500,121881.44,111350.5
+"TypeScript, Angular, Firebase",1495,121624.94,110973.5
+"Python, SQL, TensorFlow, PyTorch",1486,121210.42,109800.0
+"C++, CUDA, Computer Vision",1482,122770.26,112853.5
+"Go, Kubernetes, Docker, GCP",1480,122259.24,111246.0
+"Python, Pandas, Scikit-Learn, AWS",1476,121050.4,109346.25
+"JavaScript, React, Node.js, MongoDB",1450,121560.88,111258.25

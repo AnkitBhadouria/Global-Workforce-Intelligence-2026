@@ -1,0 +1,17 @@
+location,job_count,average_salary,median_salary
+Remote - APAC,1013,113011.7,100987.0
+"Seattle, WA, USA",979,167144.69,147443.5
+"San Francisco, CA, USA",971,163986.78,145668.5
+"Bengaluru, India",961,50069.58,44608.0
+"Austin, TX, USA",949,127308.52,112599.5
+Remote - US Only,949,114112.02,101328.5
+"Toronto, Canada",943,128464.61,112868.0
+"Amsterdam, Netherlands",939,101867.36,90030.5
+"Berlin, Germany",933,101212.32,89601.0
+Singapore,928,125832.2,112283.25
+"Paris, France",926,126091.48,112590.5
+"London, UK",923,102121.58,89871.0
+"New York, NY, USA",902,167116.17,147614.0
+"Sydney, Australia",900,128214.96,113340.5
+Remote - Global,895,114897.57,101417.0
+Remote - EMEA,889,113705.37,100445.0
