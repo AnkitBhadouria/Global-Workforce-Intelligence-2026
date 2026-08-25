@@ -1,0 +1,30 @@
+Global-Workforce-Intelligence-2026/
+│
+├── README.md
+│
+├── data/
+│   ├── global_workforce.csv
+│   ├── usajobs.csv
+│   └── workforce_master.csv
+│
+├── notebooks/
+│   └── workforce_analysis.ipynb
+│
+├── sql/
+│   ├── create_tables.sql
+│   ├── validation_queries.sql
+│   └── analysis_queries.sql
+│
+├── powerbi/
+│   └── Global_Workforce_Intelligence_2026.pbix
+│
+├── Documentation/
+│   ├── data_dictionary.md
+│   └── project_documentation.md
+│
+└── screenshots/
+    ├── page1_overview.png
+    ├── page2_job_market.png
+    ├── page3_salary.png
+    ├── page4_skills.png
+    └── page5_career.png
