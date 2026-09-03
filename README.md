@@ -1,15 +1,11 @@
 # Global Workforce Intelligence 2026
 
 ## Project Overview
-
 Global Workforce Intelligence 2026 is an end-to-end data analytics and business intelligence project analyzing technology job-market trends, salary patterns, technology demand, and career opportunities.
-
 The project combines Python, SQL, MySQL and Power BI to transform raw workforce data into an interactive five-page analytical dashboard.
 
 ## Business Objective
-
 The objective is to answer key workforce and career-market questions:
-
 - What technology roles are most in demand?
 - Which companies have the highest number of job postings?
 - Which locations have the strongest hiring demand?
@@ -20,9 +16,7 @@ The objective is to answer key workforce and career-market questions:
 - Which roles provide attractive remote opportunities?
 
 ## Dataset
-
 The project uses workforce and technology job-posting data containing:
-
 - Job ID
 - Job Title
 - Company
@@ -34,11 +28,9 @@ The project uses workforce and technology job-posting data containing:
 - Posting Date
 
 The final workforce dataset contains approximately 15,000 job records.
-
 The normalized technology-level dataset contains 53,947 technology records.
 
 ## Tools & Technologies
-
 - Python
 - Pandas
 - NumPy
@@ -51,9 +43,7 @@ The normalized technology-level dataset contains 53,947 technology records.
 - Git & GitHub
 
 ## Data Analysis Process
-
 The project follows an end-to-end analytics workflow:
-
 1. Data extraction
 2. Data loading
 3. Data quality assessment
@@ -68,9 +58,7 @@ The project follows an end-to-end analytics workflow:
 12. Business insight generation
 
 ## Data Quality
-
-Validation performed during the project included:
-
+Validation performed during the project included
 - Missing-value analysis
 - Duplicate-record checks
 - Salary validation
@@ -81,13 +69,10 @@ Validation performed during the project included:
 The main workforce dataset contained no missing values or duplicate rows during validation.
 
 ## Power BI Dashboard
-
 The final dashboard contains five analytical pages:
 
 ### 1. Global Workforce Intelligence
-
 Provides an executive overview of:
-
 - Total jobs
 - Companies
 - Locations
@@ -99,7 +84,6 @@ Provides an executive overview of:
 - Work modes
 
 ### 2. Job Market & Demand
-
 Analyzes:
 
 - Most in-demand job roles
@@ -110,9 +94,7 @@ Analyzes:
 - Job sources
 
 ### 3. Salary Intelligence
-
 Analyzes:
-
 - Average salary
 - Median salary
 - Minimum salary
@@ -124,9 +106,7 @@ Analyzes:
 - Salary ranges
 
 ### 4. Skills & Technology Intelligence
-
 Analyzes:
-
 - Technology demand
 - Technology frequency
 - Technology salary
@@ -136,9 +116,7 @@ Analyzes:
 - Technology salary by work mode
 
 ### 5. Career & Opportunity Intelligence
-
 Analyzes:
-
 - Job demand vs salary
 - Highest-paying job roles
 - Data & AI career opportunities
@@ -147,9 +125,7 @@ Analyzes:
 - Career-level opportunities
 
 ## Key Findings
-
 Some important findings from the analysis include:
-
 - Python is the most frequently occurring technology.
 - Backend Developer is among the highest-volume job roles.
 - Senior Data Scientist is one of the highest-paying roles.
@@ -161,7 +137,6 @@ Some important findings from the analysis include:
 
 ## Project Architecture
 
-```text
 Raw Data
    ↓
 Python
